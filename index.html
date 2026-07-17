@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ماتش الكورة المحترف ⚽</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <h1>كأس السوبر الاحترافي 🏆</h1>
+
+    <div id="scoreboard">
+        <div class="team-score">
+            <span class="player-dot" style="background: #ffffff; border: 2px solid red;"></span>
+            <span>البطل (أنت): <span id="player-score">0</span></span>
+        </div>
+        <div class="team-score">
+            <span class="player-dot" style="background: #ff3333;"></span>
+            <span>المنافس: <span id="ai-score">0</span></span>
+        </div>
+    </div>
+
+    <div id="canvas-container">
+        <canvas id="gameCanvas" width="900" height="500"></canvas>
+        <div id="announcement">جـوووووول! ⚽</div>
+    </div>
+
+    <div id="instructions">تحرك باستخدام الأسهم في الكيبورد ⬅️ ➡️ ⬆️ ⬇️ | ازق الكورة عشان تشوطها في الجول!</div>
+
+    <script src="main.js"></script>
+</body>
+</html>
